@@ -1,4 +1,4 @@
-## PR 형식
+## PR Conventions
 - 코드 컨벤션을 잘 지켜주세요. 컨벤션 오류로 인한 불필요한 코멘트는 시간 낭비이기 때문에 지양하는 것이 좋습니다.
 - 리뷰 가이드라인을 잘 작성해 주세요. 모든 코드 변경사항에는 의도가 필요합니다. 의도치 않게 변경된 부분이 있다면 되돌려 놓아야 하고, 줄바꿈과 같이 아주 단순한 변경사항이라도 그 부분을 리뷰어가 볼 필요가 없다면 “Just line change” 와 같은 코멘트를 달아 명시하여 리뷰 시간을 줄여줄 수 있을 것입니다. 또는 사용된 라이브러리 업데이트가 포함되었다면 해당 라이브러리의 릴리즈 노트 링크나 스크린샷을 첨부하는 것도 좋은 방법입니다.
 - 작업중, 리뷰 가능 여부를 잘 명시해 주세요. 아직 코드를 작성 중일 때에는 [WiP] (Work in Progress) 를 타이틀 앞에 추가하고, 만약 작업이 끝났으면 이를 제거하고 review-needed 태그를 설정할 수 있습니다. 한 번 작업을 마쳤다고 끝난 것이 아니기 때문에 리뷰를 반영하는 중에도 이 과정을 반복하여 명시해 주세요.
@@ -8,7 +8,7 @@
 [Client] / #88 / edit: readme
 ```
 
-## Commit 형식
+## Commit Conventions
 1. 제목과 본문을 한 줄 띄워 분리해 주세요.
 2. 제목은 영문 기준 50자 이내로 적어주세요.
 3. 제목 첫글자를 대문자로 적어주세요.
@@ -35,16 +35,16 @@
 
 - 예시
 ```
-feat: Add get data api function
+feat: add get data api function
 correct: typo
 ```
 
 
-## Issue 형식
+## Issue Conventions
 
 [Issue Card Reference](https://github.com/codestates/im30project06/issues/1)
 
-## Branch 형식
+## Branch Conventions
 1. Front-end: 페이지별 독립 브랜치
 2. Back-end: 엔드포인트별 독립 브랜치
 
@@ -63,13 +63,13 @@ FE: feat/mainpage
 BE: feat/auth
 ```
 
-## 변수 이름 - Camel-case
+## Variable Naming Conventions - Camel-case
 - clientLogin
 
-## 파일 & 생성자 이름 - Pascal-case
+## File & Constructor Naming Conventions - Pascal-case
 - ClientSide
 
-## Lint 규칙
+## Lint Rules
 - semistandard 를 따릅니다.
 - VS Code의 Prettier를 사용합니다.
 
@@ -81,34 +81,35 @@ BE: feat/auth
 - 더 많은 정보는 https://standardjs.com/rules.html 를 참고하세요.
     - 위 링크의 룰에서 오직 한 가지만 예외입니다. 세미 콜론 사용을 허용합니다.
 
-## Version Unite
-1. Node.js: `v14.17.5`
-2. npm: `v7.21.0`
-3. react: `v17.0.2`
+## Version
+- Node.js: `v14.17.5`
+- npm: `v7.21.0`
+- React: `v17.0.2`
 
-## 코드리뷰 (+ PR 리뷰 및 Merge)
-1. 월-금 오후 5시
-2. 1시간 30분-2시간
-3. PR 리뷰 및 Merge는 팀원 모두가 모였을 때 진행하여 추후 Conflict를 최대한 방지한다.
+## Code Review (+ PR Review / Merge)
+- 월-금 `오후 5시`, 1시간 30분-2시간
+- 하루 동안의 진행 상황 공유
+- 내일 할 일 공유
+- PR 리뷰 및 Merge
+    - PR 리뷰 및 Merge는 팀원 모두가 모였을 때 진행하여 Conflict를 사전에 방지한다.
 
-## 테스트
-- 특정 기능이 완료되었을 경우 클라이언트와 서버를 통합하여 테스트 진행
+## Test Rules
+- 특정 기능이 완료되었을 경우 클라이언트와 서버를 통합하여 바로 테스트 진행
 
-## 배포
+## Distribution Rules
 - AWS를 통한 배포
 - 배포 자동화
     - 금액적인 문제 고려 후, 2분기에 재협의 필요
 
-## Devlog 작성
+## Devlog Rules
 - 1분기: 매주 3개 이상 
 - 2분기: 추후 협의 예정
 
+## Communication Rules
+- 디스코드와 줌을 이용
+- 수시로 진행 상황을 공유하고 긴급상황 발생 시 바로 팀원 소집
 
-## 의사소통 규칙
-1. 디스코드와 줌을 이용
-2. 이슈 발생 시, 수시로 연락 => 긴급상황 발생 시 소집
-
-## 휴식
-1. 충분한 수면시간 확보
-2. 주 52시간 초과하지 않기(?)
-3. 추석 연휴는 응급한 이슈가 없을 시 자율적으로 보내기
+## Break Rules
+- 충분한 수면시간 확보
+- 주 52시간 초과하지 않기(?)
+- 추석 연휴는 응급한 이슈가 없을 시 자율적으로 보내기

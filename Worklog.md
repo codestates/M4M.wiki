@@ -18,6 +18,7 @@
 - stack: React
 - contributions:
 
+</details>
 
 
 ### 김태호

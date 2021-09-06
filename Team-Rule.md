@@ -81,7 +81,7 @@ BE: feat/auth
 - 더 많은 정보는 https://standardjs.com/rules.html 를 참고하세요.
     - 위 링크의 룰에서 오직 한 가지만 예외입니다. 세미 콜론 사용을 허용합니다.
 
-## Version
+## Software / Framework Version
 - Node.js: `v14.17.5`
 - npm: `v7.21.0`
 - React: `v17.0.2`

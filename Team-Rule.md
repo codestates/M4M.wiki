@@ -44,7 +44,7 @@ correct: typo
 
 [Issue Card Reference](https://github.com/codestates/im30project06/issues/1)
 
-## Branch Conventions
+## Branch Naming Conventions
 1. Front-end: 페이지별 독립 브랜치
 2. Back-end: 엔드포인트별 독립 브랜치
 

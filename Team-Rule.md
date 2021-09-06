@@ -1,52 +1,114 @@
-## Team Rules:
+## PR 형식
+- 코드 컨벤션을 잘 지켜주세요. 컨벤션 오류로 인한 불필요한 코멘트는 시간 낭비이기 때문에 지양하는 것이 좋습니다.
+- 리뷰 가이드라인을 잘 작성해 주세요. 모든 코드 변경사항에는 의도가 필요합니다. 의도치 않게 변경된 부분이 있다면 되돌려 놓아야 하고, 줄바꿈과 같이 아주 단순한 변경사항이라도 그 부분을 리뷰어가 볼 필요가 없다면 “Just line change” 와 같은 코멘트를 달아 명시하여 리뷰 시간을 줄여줄 수 있을 것입니다. 또는 사용된 라이브러리 업데이트가 포함되었다면 해당 라이브러리의 릴리즈 노트 링크나 스크린샷을 첨부하는 것도 좋은 방법입니다.
+- 작업중, 리뷰 가능 여부를 잘 명시해 주세요. 아직 코드를 작성 중일 때에는 [WiP] (Work in Progress) 를 타이틀 앞에 추가하고, 만약 작업이 끝났으면 이를 제거하고 review-needed 태그를 설정할 수 있습니다. 한 번 작업을 마쳤다고 끝난 것이 아니기 때문에 리뷰를 반영하는 중에도 이 과정을 반복하여 명시해 주세요.
 
-### PR 형식
-1. [Client/Server]
-2. #(몇 번 째 PR인지)
-3. 세부사항
+- 예시
+```
+[Client] / #88 / edit: readme
+```
 
-Ex. `[Client]/#32/버튼 위치 변경`
+## Commit 형식
+1. 제목과 본문을 한 줄 띄워 분리해 주세요.
+2. 제목은 영문 기준 50자 이내로 적어주세요.
+3. 제목 첫글자를 대문자로 적어주세요.
+4. 제목 끝에 . 는 금지합니다.
+5. 제목은 명령어로 작성합니다.
+6. 본문은 50자마다 줄을 바꿔주세요.
+7. 본문은 어떻게 변경했는지 보다 무엇을 변경했는지, 왜 변경했는지 에 맞추어 작성하세요.
 
-### Commit 형식
-1. 세부사항(PR 형식 뒷단과 동일)
-2. 어떻게 수정 되었는지
 
-Ex. `버튼 위치 변경/왼쪽 정렬 ▶️ 가운데 정렬`
+### Commit type의 종류
+1. feat: 새로운 기능 추가
+2. fix: 버그 수정
+3. docs: 문서 관련
+4. refactor: 코드 리팩토링
+5. test: 테스트 코드
+6. chore: 빌드 업무 수정, 패키지 매니저 수정 등
+7. add: 기능도 아니고 문서도 아니고 애매한 뭔가를 추가할 때
+8. delete: 삭제
+9. update: 버전 업데이트
+10. rename: 이름 변경
+11. move: 코드나 파일 이동
+12. modify: 수정
+13. correct: 문법 오류, 타입 변경, 오타 등
 
-### Issue 형식
+- 예시
+```
+feat: Add get data api function
+correct: typo
+```
 
-💻 Click the below link to check reference
+
+## Issue 형식
 
 [Issue Card Reference](https://github.com/codestates/im30project06/issues/1)
 
-### Branch 형식
-1. 기능
-2. 세부사항
+## Branch 형식
+1. Front-end: 페이지별 독립 브랜치
+2. Back-end: 엔드포인트별 독립 브랜치
 
-Ex. `feat/searchbar`
+|종류|사용패턴|특징|
+|------|---|---|
+|main|main|프로덕션 스냅샷<br>가장 최신의 배포된 버전|
+| dev | dev |릴리즈 계획에 따라서 Github에서 기본 브랜치로 지정|
+|feat|feat/이슈번호-이름<br>feat/1-branch-name|dev에 병합|
+|hotfix|hotfix/이슈번호<br>hotfix/#911|메인에 병합|
 
-### 변수 이름 형식
-Camel-case
 
-Ex. `clientLogin`
+- 예시
 
-### 파일 & 생성자 이름 형식
-Pascal-case
+```
+FE: feat/mainpage
+BE: feat/auth
+```
 
-Ex. `ClientSide`
+## 변수 이름 - Camel-case
+- clientLogin
 
-### Version Unite
+## 파일 & 생성자 이름 - Pascal-case
+- ClientSide
+
+## Lint 규칙
+- semistandard 를 따릅니다.
+- VS Code의 Prettier를 사용합니다.
+
+주요 규칙
+- space는 두 칸, 탭 사용 x
+- 오직 single quote만 사용, 템플릿 리터럴은 표현식 사용할때만 사용하세요.
+- var 는 사용하지 않습니다.
+- 키워드 다음엔 스페이스 하나를 띄워주세요.
+- 더 많은 정보는 https://standardjs.com/rules.html 를 참고하세요.
+    - 위 링크의 룰에서 오직 한 가지만 예외입니다. 세미 콜론 사용을 허용합니다.
+
+## Version Unite
 1. Node.js: `v14.17.5`
 2. npm: `v7.21.0`
 3. react: `v17.0.2`
 
-### Lint
-1. tool: Prettier
+## 코드리뷰 (+ PR 리뷰 및 Merge)
+1. 월-금 오후 5시
+2. 1시간 30분-2시간
+3. PR 리뷰 및 Merge는 팀원 모두가 모였을 때 진행하여 추후 Conflict를 최대한 방지한다.
 
-### 코드리뷰 시간
-1. 매일 오후 5시
+## 테스트
+- 특정 기능이 완료되었을 경우 클라이언트와 서버를 통합하여 테스트 진행
 
-### Devlog 작성
-1. 매주 3개 이상 (1분기)
+## 배포
+- AWS를 통한 배포
+- 배포 자동화
+    - 금액적인 문제 고려 후, 2분기에 재협의 필요
 
-[Devlog Card Reference](https://github.com/codestates/im30project06/issues/2)
+## Devlog 작성
+- 1분기: 매주 3개 이상 
+- 2분기: 추후 협의 예정
+
+
+## 의사소통 규칙
+1. 디스코드와 줌을 이용
+2. 이슈 발생 시, 수시로 연락 => 긴급상황 발생 시 소집
+
+## 휴식
+1. 충분한 수면시간 확보
+2. 주 52시간 초과하지 않기(?)
+3. 추석 연휴는 응급한 이슈가 없을 시 자율적으로 보내기

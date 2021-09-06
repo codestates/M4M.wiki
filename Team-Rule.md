@@ -35,8 +35,8 @@
 
 - 예시
 ```
-feat: add get data api function
-correct: typo
+feat: Add get data api function
+correct: Typo
 ```
 
 
@@ -70,7 +70,7 @@ BE: feat/auth
 - ClientSide
 
 ## Lint Rules
-- semistandard 를 따릅니다.
+- semistandard를 따릅니다.
 - VS Code의 Prettier를 사용합니다.
 
 주요 규칙
@@ -112,4 +112,4 @@ BE: feat/auth
 ## Break Rules
 - 충분한 수면시간 확보
 - 주 52시간 초과하지 않기(?)
-- 추석 연휴는 응급한 이슈가 없을 시 자율적으로 보내기
+- 응급한 이슈가 없을 시, 추석 연휴는 자율적으로 보내기

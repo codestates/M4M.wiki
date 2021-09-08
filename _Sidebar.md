@@ -1,12 +1,12 @@
-- [Home](https://github.com/codestates/im30project06/wiki)
+- [Home](https://github.com/codestates/M4M/wiki)
 
 - About Team
-    - [Worklog](https://github.com/codestates/im30project06/wiki/Worklog)
-    - [Team Rule](https://github.com/codestates/im30project06/wiki/Team-Rule)
+    - [Worklog](https://github.com/codestates/M4M/wiki/Worklog)
+    - [Team Rule](https://github.com/codestates/M4M/wiki/Team-Rule)
 - Produce
-    - [Requirements](https://github.com/codestates/im30project06/wiki/Requirements)
-    - [DB schema](https://github.com/codestates/im30project06/wiki/DB-schema)
-    - [Wireframe](https://github.com/codestates/im30project06/wiki/Wireframe)
-    - [UI Design](https://github.com/codestates/im30project06/wiki/UI-Design)
-    - [API](https://github.com/codestates/im30project06/wiki/API)
-    - [FlowChart](https://github.com/codestates/im30project06/wiki/FlowChart)
+    - [Requirements](https://github.com/codestates/M4M/wiki/Requirements)
+    - [DB schema](https://github.com/codestates/M4M/wiki/DB-schema)
+    - [Wireframe](https://github.com/codestates/M4M/wiki/Wireframe)
+    - [UI Design](https://github.com/codestates/M4M/wiki/UI-Design)
+    - [API](https://github.com/codestates/M4M/wiki/API)
+    - [FlowChart](https://github.com/codestates/M4M/wiki/FlowChart)

@@ -1,5 +1,14 @@
 ## 어떤 일을 하였나요?
 
+<details>
+<summary>하경주</summary>
+
+- [<img src="https://img.shields.io/badge/Github-TTurbo0824-181717?style=for-the-badge&logo=GitHub/">](https://github.com/TTurbo0824)
+- Position: Team-leader, Front-end => Back-end
+- stack: React
+- contributions:
+
+</details>
 
 <details>
 <summary>김무현</summary>

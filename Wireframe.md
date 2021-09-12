@@ -1,30 +1,30 @@
 ## Landing Page
-<img width="600" alt="Screen Shot 2021-09-10 at 7 54 55 AM" src="https://user-images.githubusercontent.com/29108753/132773560-495d51eb-49ad-470a-8275-24a5d52e7f73.png">
+<img width="600" alt="landing_page" src="https://user-images.githubusercontent.com/29108753/132967461-75a1a612-d70b-4aa7-9495-cd810bc33a28.png">
 
 ## Login Modal
-<img width="600" alt="Screen Shot 2021-09-10 at 7 56 08 AM" src="https://user-images.githubusercontent.com/29108753/132774175-631fbfaa-06ae-4309-8567-6b3c46222554.png">
+<img width="600" alt="login" src="https://user-images.githubusercontent.com/29108753/132967475-0b63db5f-931f-42ce-b2bc-2608a2ebf545.png">
 
 ## Signup Modal
-<img width="600" alt="Screen Shot 2021-09-10 at 7 56 21 AM" src="https://user-images.githubusercontent.com/29108753/132773623-0c7a4c82-0588-4881-b427-bcef6acdc01e.png">
+<img width="600" alt="signup" src="https://user-images.githubusercontent.com/29108753/132967476-f8231bb2-6a21-404f-8ee5-a511d3304f8c.png">
 
 ## My Page (Liked Songs)
-<img width="600" alt="Screen Shot 2021-09-10 at 8 06 57 AM" src="https://user-images.githubusercontent.com/29108753/132773976-7405cfd0-5189-4ed4-ac92-8a4e0db73b35.png">
+<img width="600" alt="mypage_mylike" src="https://user-images.githubusercontent.com/29108753/132967547-d6efb828-96b5-429e-ae79-feedeb30ce4e.png">
 
 ## My Page (My Info Edit)
-<img width="600" alt="Screen Shot 2021-09-10 at 8 07 14 AM" src="https://user-images.githubusercontent.com/29108753/132773974-19f30c0d-7390-48ee-b157-5bea573a3b3e.png">
+<img width="600" alt="mypage_editinfo" src="https://user-images.githubusercontent.com/29108753/132967484-08ed630e-32bf-4132-86ae-fab57c23ddfc.png">
 
 ## Main Page
-<img width="600" alt="Screen Shot 2021-09-10 at 7 55 49 AM" src="https://user-images.githubusercontent.com/29108753/132773707-269dd4c2-50bd-42a6-acc1-a79fda39f306.png">
+<img width="600" alt="mainpage" src="https://user-images.githubusercontent.com/29108753/132967515-d6037d91-97f2-4b91-ad64-2ac48c9bb8c8.png">
 
 ## Song Detail Page
-<img width="600" alt="Screen Shot 2021-09-10 at 7 56 47 AM" src="https://user-images.githubusercontent.com/29108753/132773811-65c5e7d5-1874-4525-9477-a433d34e8d8b.png">
+<img width="600" alt="songdetail" src="https://user-images.githubusercontent.com/29108753/132967516-61f1a2a4-7827-4eea-87a2-7c1fe7acf09e.png">
 
 ## Recommendation Page (Q&A)
-<img width="600" alt="Screen Shot 2021-09-10 at 7 57 15 AM" src="https://user-images.githubusercontent.com/29108753/132773719-f4d41731-6355-4d82-b15d-adcf2a99528f.png">
+<img width="600" alt="recommend_qnaM" src="https://user-images.githubusercontent.com/29108753/132967557-86c2ce53-ef1a-4775-b760-d14a4702052c.png">
 
 
 ## Recommendation Page (Result)
-<img width="600" alt="Screen Shot 2021-09-10 at 7 57 01 AM" src="https://user-images.githubusercontent.com/29108753/132773723-ecc4e1dc-2133-4455-9e31-3072b1472e26.png">
+<img width="600" alt="recommend_result" src="https://user-images.githubusercontent.com/29108753/132967556-5b8d39ad-3323-44e6-a5b5-74e9079e2a70.png">
 
 
 

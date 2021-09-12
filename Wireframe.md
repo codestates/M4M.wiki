@@ -8,7 +8,7 @@
 <img width="600" alt="signup" src="https://user-images.githubusercontent.com/29108753/132967476-f8231bb2-6a21-404f-8ee5-a511d3304f8c.png">
 
 ## My Page (Liked Songs)
-<img width="600" alt="mypage_mylike" src="https://user-images.githubusercontent.com/29108753/132967547-d6efb828-96b5-429e-ae79-feedeb30ce4e.png">
+<img width="600" alt="mypage_mylike" src="https://user-images.githubusercontent.com/29108753/132967810-1c3902f6-25a5-4094-a27a-3470b659d07b.png">
 
 ## My Page (My Info Edit)
 <img width="600" alt="mypage_editinfo" src="https://user-images.githubusercontent.com/29108753/132967484-08ed630e-32bf-4132-86ae-fab57c23ddfc.png">

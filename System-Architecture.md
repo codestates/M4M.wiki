@@ -1,1 +1,1 @@
-[<img width="950" alt="Flowchart (1)" src="https://user-images.githubusercontent.com/29108753/132833852-5ef529d6-c3a4-44e2-bd94-682d044b8973.png">](https://user-images.githubusercontent.com/29108753/132833852-5ef529d6-c3a4-44e2-bd94-682d044b8973.png)
+[<img width="950" alt="system_architecture" src="https://user-images.githubusercontent.com/29108753/133097257-5eb50235-020c-4a6d-ad98-8961a7ba6acc.png">](https://user-images.githubusercontent.com/29108753/133097257-5eb50235-020c-4a6d-ad98-8961a7ba6acc.png)

@@ -43,7 +43,7 @@
 
 **Withdrawal** 
 
-<img src = "https://user-images.githubusercontent.com/29108753/136241112-320a8e43-9563-4aef-b234-e40f723f2eee.gif" width="650px">
+<img src = "https://user-images.githubusercontent.com/29108753/136245219-c8b0106a-6556-4417-a18f-04df6e5d87ca.gif" width="650px">
 
 **Music Search** 
 
@@ -63,7 +63,6 @@
 
 **Music Recommend Page**
 
-<img src = "https://user-images.githubusercontent.com/29108753/136244920-f9753044-6b8f-4166-bd96-de5a036b1913.gif
-" width="650px">
+<img src = "https://user-images.githubusercontent.com/29108753/136246300-d58e748f-546b-4e43-87cc-f24af0dbab2f.gif" width="650px">
 
 </details>

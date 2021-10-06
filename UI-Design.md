@@ -11,7 +11,7 @@
 
 **SignUp**
 
-<img src = "https://drive.google.com/uc?id=1sivRZJ_G8f8AWz6AHb80fpzMuDSCwWov" width="650px">
+<img src = "https://user-images.githubusercontent.com/29108753/136294899-003ab953-042f-4b97-95c4-31976ba24079.gif" width="650px">
 
 
 **Login** 
@@ -36,7 +36,7 @@
 
 **Liked Songs Page** 
 
-<img src = "https://drive.google.com/uc?id=1iENCJic2YPGBtpYTyQ-JnRVZ2Et0XlQt" width="650px">
+<img src = "https://user-images.githubusercontent.com/29108753/136295198-75dabf0e-4eec-4240-909a-3c3021be3612.gif" width="650px">
 
 **Withdrawal** 
 
@@ -48,7 +48,7 @@
 
 **Music Filtering** 
 
-<img src = "https://drive.google.com/uc?id=1d5igGFZREvsjHfgvgFNAdfkzjcLIrYv_" width="650px">
+<img src = "https://user-images.githubusercontent.com/29108753/136294353-71a7660f-1716-4879-8745-3fb541e6e517.gif" width="650px">
 
 **Hashtag / Like** 
 

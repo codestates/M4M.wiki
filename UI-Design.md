@@ -21,7 +21,7 @@
 
 **Kakao Login** 
 
-<img src = "https://drive.google.com/uc?id=1tRaSKsZaGVfJyx9gBPPzg_T6zIK1Hk8K" width="650px">
+<img src = "https://user-images.githubusercontent.com/29108753/136247778-bda25f9d-0442-4de0-b911-4e3ea3fae90f.gif" width="650px">
 
 
 **Logout** 

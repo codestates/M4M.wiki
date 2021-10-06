@@ -1,4 +1,6 @@
 # M4M (Music for Millennials)
+<br>
+<img width="250" alt="logo" src="https://user-images.githubusercontent.com/29108753/136206315-137f518a-20c5-45a6-8468-bc72c2f92ae5.png">
 
 ### **밀레니얼 세대를 위한 세대공감 음악 추천 및 검색 서비스 M4M.**  
 밀레니얼 세대의 감성을 촉촉히 해줄 1992년부터 2009년까지의 노래들을 준비했습니다!  

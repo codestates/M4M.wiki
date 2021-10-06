@@ -13,19 +13,16 @@
 
 <img src = "https://drive.google.com/uc?id=1sivRZJ_G8f8AWz6AHb80fpzMuDSCwWov" width="650px">
 
-<br>
 
 **Login** 
 
 <img src = "https://user-images.githubusercontent.com/29108753/136241112-320a8e43-9563-4aef-b234-e40f723f2eee.gif" width="650px">
 
-<br>
 
 **Kakao Login** 
 
 <img src = "https://drive.google.com/uc?id=1tRaSKsZaGVfJyx9gBPPzg_T6zIK1Hk8K" width="650px">
 
-<br>
 
 **Logout** 
 

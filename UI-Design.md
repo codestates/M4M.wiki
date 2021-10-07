@@ -11,7 +11,7 @@
 
 **SignUp**
 
-<img src = "https://user-images.githubusercontent.com/29108753/136294899-003ab953-042f-4b97-95c4-31976ba24079.gif" width="650px">
+<img src = "https://user-images.githubusercontent.com/29108753/136321201-8dbe176e-291c-4071-87eb-8a35c86ad4a6.gif" width="650px">
 
 
 **Login** 

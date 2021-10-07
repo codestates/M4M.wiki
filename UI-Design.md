@@ -9,7 +9,12 @@
 <summary>Web</summary>
 <br>
 
-**SignUp**
+**Landing Page**
+
+<img src = "https://user-images.githubusercontent.com/29108753/136364997-d0736d80-e836-4e91-9227-0b1b3ad4a75e.gif" width="650px">
+
+
+**Sign Up**
 
 <img src = "https://user-images.githubusercontent.com/29108753/136321201-8dbe176e-291c-4071-87eb-8a35c86ad4a6.gif" width="650px">
 

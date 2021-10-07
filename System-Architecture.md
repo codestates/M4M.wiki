@@ -1,1 +1,1 @@
-<img width="2432" alt="system-architecture" src="https://user-images.githubusercontent.com/29108753/136301556-64393404-bf9d-4d83-b8c2-12b8ff4b284e.png">
+<img width="2432" alt="system-architecture" src="https://user-images.githubusercontent.com/29108753/136301752-3715769e-5c7f-4e04-a123-c3c5fb4dc126.png">

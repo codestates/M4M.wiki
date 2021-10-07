@@ -1,21 +1,16 @@
 [M4M API Document Link](https://tturbo0824.gitbook.io/m4m-api/)  <br><br>
-<img width="800" alt="api_document" src="https://user-images.githubusercontent.com/29108753/134998012-c339dff4-8ccc-4c21-bc69-b357fd287a67.png">
+<img width="800" alt="api_document" src="https://user-images.githubusercontent.com/29108753/136309134-e5c2a041-274f-4d84-a600-349b76ec5e62.png">
 
 ## API Document
-* Login
 * Signup
+* Auth
+* Login
 * Logout
-* Kakao
 * UserInfo
-* EditUserInfo
 * Withdrawal
 * MyLike
-* DeleteMyLike
 * Mainpage
 * Song?query=
-* HitHashtagLike
-* DeleteHashtagLike
+* HashtagLike
 * Comment
-* EditComment
-* DeleteComment
-
+* Recommendation

@@ -12,4 +12,6 @@
 추천받은 노래를 친구/동료들과 공유해보면서 추억여행을 떠나보세요!
 <br><br>
 
-⇒ **<i>[M4M과 함께 추억여행 떠나기](https://music4millennials.live/)</i>**
+### **[M4M 배포링크](https://music4millennials.live/)**
+### **[M4M Client](https://github.com/codestates/M4M/tree/master/client)**
+### **[M4M Server](https://github.com/codestates/M4M/tree/master/server)**

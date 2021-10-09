@@ -1,6 +1,56 @@
 <details>
 
 <summary>Mobile</summary>
+<br>
+
+**Landing Page**
+
+<img width="275" alt="signup" src="https://user-images.githubusercontent.com/29108753/136659596-422f3df2-d5e0-4718-83d3-6b83fbcd393a.png">
+
+<br>
+<br>
+
+**Sign Up**
+
+<img width="275" alt="signup" src="https://user-images.githubusercontent.com/29108753/136659468-241e6f39-d28a-4da5-8651-c84cd074a326.png">
+
+<br>
+<br>
+
+**Login** 
+
+<img width="275" alt="login" src="https://user-images.githubusercontent.com/29108753/136659503-6485419b-3670-4722-8203-16c1b3826db6.png">
+
+<br>
+<br>
+
+**Logout** 
+
+<img width="275" alt="logout" src="https://user-images.githubusercontent.com/29108753/136659634-818bc963-7c71-41fc-b2a9-411b1a11c867.png">
+
+<br>
+<br>
+
+**Mainpage**
+
+<img width="275" alt="mainpage" src="https://user-images.githubusercontent.com/29108753/136659805-515eb491-e838-4a40-a8f0-4c173f72bb7d.png">
+
+<br>
+<br>
+
+**Search**
+
+<br>
+<br>
+
+**User: My Info & Liked Songs List**
+
+<img width="275" alt="mypage" src="https://user-images.githubusercontent.com/29108753/136659926-697ff8df-71a6-4fd3-8ba1-1a11ca2386d1.png"> &#160;&#160;&#160;
+<img width="275" alt="mylike" src="https://user-images.githubusercontent.com/29108753/136659930-d64e58b2-ca72-418e-a1c0-da993c39fd76.png">
+
+**Music Recommend Page**
+
+<img width="275" alt="recommend" src="https://user-images.githubusercontent.com/29108753/136660007-51408cca-d908-488a-897e-becb5c5eba26.png">
 
 </details>
 

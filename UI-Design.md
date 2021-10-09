@@ -5,7 +5,7 @@
 
 **Landing Page**
 
-<img width="275" alt="signup" src="https://user-images.githubusercontent.com/29108753/136659596-422f3df2-d5e0-4718-83d3-6b83fbcd393a.png">
+<img width="275" alt="landing" src="https://user-images.githubusercontent.com/29108753/136659596-422f3df2-d5e0-4718-83d3-6b83fbcd393a.png">
 
 <br>
 <br>
@@ -120,3 +120,11 @@
 <img src = "https://user-images.githubusercontent.com/29108753/136246300-d58e748f-546b-4e43-87cc-f24af0dbab2f.gif" width="650px">
 
 </details>
+
+**Mobile vs. Web**
+
+<img width="275" alt="landingmobile" src="https://user-images.githubusercontent.com/29108753/136659596-422f3df2-d5e0-4718-83d3-6b83fbcd393a.png">
+
+<br><br>
+
+<img width="608" alt="landingweb" src="https://user-images.githubusercontent.com/29108753/136661296-388f5fa7-9309-462e-b718-7765015a8510.png">

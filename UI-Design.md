@@ -5,7 +5,7 @@
 
 **Landing Page**
 
-<img width="275" alt="landing" src="https://user-images.githubusercontent.com/29108753/136659596-422f3df2-d5e0-4718-83d3-6b83fbcd393a.png">
+<img width="275" alt="landing" src="https://user-images.githubusercontent.com/29108753/136686126-c25488f0-4b77-4ed0-b435-ce0a4b73a525.png">
 
 <br/>
 

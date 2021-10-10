@@ -10,8 +10,24 @@
 <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=Express&logoColor=white"/></a>
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=MySQL&logoColor=white"/></a> <img src="https://img.shields.io/badge/Sequelize-258FFA?style=flat-square&logo=sequelize"/></a> <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=Amazon AWS&logoColor=white"/></a>
 <details>
-<summary>Contributions</summary>
-- 
+<summary>Contribution</summary>
+<br/>
+
+**1. 프론트엔드**
+- 회원 정보 페이지
+- 회원 관심 노래 페이지
+- 곡 상세 정보 페이지
+- 음악 추천 페이지
+
+**2. 백엔드**
+- 회원정보 컨트롤러 (정보 조회 & 수정, 회원 탈퇴 기능 구현)
+- 관심 노래 리스트 컨트롤러 (정보 조회, 아이템 삭제 기능 구현)
+- 메인페이지 컨트롤러 (전체 곡 조회 기능 구현)
+- 음악 추천 컨트롤러 (음악 추천 기능 구현)
+
+**3. 배포**
+- 배포 자동화 구축 (AWS) 
+- HTTPS 적용 (AWS) 
 
 </details>
 
@@ -25,8 +41,9 @@
 <img src="https://img.shields.io/badge/Axios-blueviolet?style=flat-square&logo=axios"/></a> <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=JSONWEBTokens&logoColor=white"/></a> <img src="https://img.shields.io/badge/OAuth_2.0-000000?style=flat-square&logo=oauth-2.0"/></a>
 <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=Amazon AWS&logoColor=white"/></a>
 <details>
-<summary>Contributions</summary>
-- 
+<summary>Contribution</summary>
+ 
+
 </details>
 
 
@@ -39,8 +56,9 @@
 <img src="https://img.shields.io/badge/Axios-blueviolet?style=flat-square&logo=axios"/></a>
 <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=Amazon AWS&logoColor=white"/></a>
 <details>
-<summary>Contributions</summary>
-- 
+<summary>Contribution</summary>
+
+
 </details>
 
 
@@ -53,6 +71,7 @@
 <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=JSONWEBTokens&logoColor=white"/></a> <img src="https://img.shields.io/badge/OAuth_2.0-000000?style=flat-square&logo=oauth-2.0"/></a>
 <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=Amazon AWS&logoColor=white"/></a>
 <details>
-<summary>Contributions</summary>
-- 
+<summary>Contribution</summary>
+
+
 </details>

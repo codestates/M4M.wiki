@@ -42,8 +42,17 @@
 <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=Amazon AWS&logoColor=white"/></a>
 <details>
 <summary>Contribution</summary>
- 
+<br />
 
+**1. 프론트엔드**
+
+- 로그인 페이지
+   * JWT 로그인
+   * 소셜 로그인(카카오)
+- 회원가입 페이지
+   * 유효성 검사 기능
+   * 이메일 인증 기능
+- Notice 모달
 </details>
 
 

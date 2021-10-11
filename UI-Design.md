@@ -65,17 +65,17 @@
 
 **Sign Up**
 
-<img src = "https://user-images.githubusercontent.com/29108753/136321201-8dbe176e-291c-4071-87eb-8a35c86ad4a6.gif" width="650px">
+<img src = "https://user-images.githubusercontent.com/29108753/136779415-977b5b96-b575-4073-8f0c-d3d86e695738.gif" width="650px">
 
 
 **Login** 
 
-<img src = "https://user-images.githubusercontent.com/29108753/136241112-320a8e43-9563-4aef-b234-e40f723f2eee.gif" width="650px">
+<img src = "https://user-images.githubusercontent.com/29108753/136779224-9a3d1d73-f152-4670-96a6-6be989bee51c.gif" width="650px">
 
 
 **Kakao Login** 
 
-<img src = "https://user-images.githubusercontent.com/29108753/136247778-bda25f9d-0442-4de0-b911-4e3ea3fae90f.gif" width="650px">
+<img src = "https://user-images.githubusercontent.com/29108753/136777954-33947be6-114c-4792-9978-6c4b910c8855.gif" width="650px">
 
 
 **Logout** 
@@ -85,16 +85,16 @@
 
 **Edit User Info** 
 
-<img src = "https://user-images.githubusercontent.com/29108753/136242847-a2485313-eacf-4021-853c-be29188404db.gif" width="650px">
+<img src = "https://user-images.githubusercontent.com/29108753/136778598-80d70697-a69d-48cd-ab7f-8f0a11e59aa4.gif" width="650px">
 
 
 **Liked Songs Page** 
 
-<img src = "https://user-images.githubusercontent.com/29108753/136295198-75dabf0e-4eec-4240-909a-3c3021be3612.gif" width="650px">
+<img src = "https://user-images.githubusercontent.com/29108753/136778663-af7fea1b-7e90-4e1d-bffa-e9f701848048.gif" width="650px">
 
 **Withdrawal** 
 
-<img src = "https://user-images.githubusercontent.com/29108753/136245219-c8b0106a-6556-4417-a18f-04df6e5d87ca.gif" width="650px">
+<img src = "https://user-images.githubusercontent.com/29108753/136778888-cbbe690e-586f-4144-bd2f-3b596b7e5675.gif" width="650px">
 
 **Music Search** 
 
@@ -106,15 +106,15 @@
 
 **Hashtag / Like** 
 
-<img src = "https://user-images.githubusercontent.com/29108753/136244614-3c1bccde-8474-4846-8a95-1bd41dbd91e5.gif" width="650px">
+<img src = "https://user-images.githubusercontent.com/29108753/136778858-9f3328fd-5483-404c-851b-1f3cceec7262.gif" width="650px">
 
 **Comment** 
 
-<img src = "https://user-images.githubusercontent.com/29108753/136244941-677516b7-fffe-4f83-bd6d-14995f2768df.gif" width="650px">
+<img src = "https://user-images.githubusercontent.com/29108753/136778888-cbbe690e-586f-4144-bd2f-3b596b7e5675.gif" width="650px">
 
 **Music Recommend Page**
 
-<img src = "https://user-images.githubusercontent.com/29108753/136246300-d58e748f-546b-4e43-87cc-f24af0dbab2f.gif" width="650px">
+<img src = "https://user-images.githubusercontent.com/29108753/136777322-554a48cf-ec1a-4629-b804-4d0ebf4a24fc.gif" width="650px">
 
 </details>
 

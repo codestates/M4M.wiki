@@ -57,6 +57,7 @@
 <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=Amazon AWS&logoColor=white"/></a>
 <details>
 <summary>Contribution</summary>
+<br />
 
 **1. 프론트엔드**
 - 랜딩 페이지

@@ -98,12 +98,10 @@ BE: feat/auth
 
 ## Distribution Rules
 - AWS를 통한 배포
-- 배포 자동화
-    - 금액적인 문제 고려 후, 2분기에 재협의 필요
+- 배포 자동화 및 HTTPS 적용
 
 ## Devlog Rules
-- 1분기: 매주 3개 이상 
-- 2분기: 추후 협의 예정
+- 매주 3개 내외 
 
 ## Communication Rules
 - 디스코드와 줌을 이용

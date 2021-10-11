@@ -81,6 +81,18 @@
 <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=Amazon AWS&logoColor=white"/></a>
 <details>
 <summary>Contribution</summary>
+<br />
 
+**1. 백엔드**
+- 회원가입 컨트롤러
+- 이메일 인증 컨트롤러
+- 로그인 / 로그아웃 컨트롤러
+- 좋아요 / 해시태그 컨트롤러
+- 댓글 추가 / 수정 / 삭제 컨트롤러
+- 곡 상세 페이지 컨트롤러
+
+**2. 배포**
+- EC2, S3, RDS
+- 배포 자동화
 
 </details>
